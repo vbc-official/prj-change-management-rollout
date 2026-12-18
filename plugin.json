@@ -1,0 +1,17 @@
+{
+  "name": "prj-change-management-rollout",
+  "displayName": "Leading Organizational Tool or Process Rollouts With High Adoption (Triển khai chuyển đổi công cụ hoặc quy trình đạt tỷ lệ áp dụng cao)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-change-management-rollout",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Leading Organizational Tool or Process Rollouts With High Adoption | Triển khai chuyển đổi công cụ hoặc quy trình đạt tỷ lệ áp dụng cao - Lập kế hoạch và thực thi thay đổi tổ chức dựa",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-change-management-rollout (Triển khai chuyển đổi công cụ hoặc quy trình đạt tỷ lệ áp dụng cao) to my current task",
+    "Validate inputs and checklist for prj-change-management-rollout"
+  ]
+}
